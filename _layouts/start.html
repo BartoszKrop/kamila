@@ -13,7 +13,7 @@ layout: default
 </section>
 
 <section class="willkommen"><div class="innen">
-  <h2{% if t.start.motto_lang %} lang="{{ t.start.motto_lang }}"{% endif %}>{{ t.start.motto | join: "<br>" }}</h2>
+  <h2{% if t.start.motto_lang %} lang="{{ t.start.motto_lang }}"{% endif %}>{{ t.start.motto | join: "<br>" }}<span class="zeichnen"><svg class="welle" viewBox="0 0 220 30" aria-hidden="true"><path pathLength="1" d="M2 19C28 5 47 7 70 17S112 31 140 15S190 5 218 13"/></svg></span></h2>
   <div>
     <p><b>{{ t.start.gruss }}</b></p>
     {% for a in t.start.text %}<p>{{ a }}</p>
@@ -79,4 +79,34 @@ layout: default
   <div><h3>{{ t.kontakt.anfahrt }}</h3>
     <p><b>Health Space Berlin</b><br>{{ p.adresse | join: "<br>" }}</p>
     <p><b>{{ t.kontakt.oepnv }}</b><br>{{ p.oepnv | join: "<br>" }}</p></div>
+</div></section>
+
+{% assign o = t.opinie %}{% assign liste = site.data.opinie %}
+<section class="opinie" id="opinie"><div class="innen">
+{% if liste.size > 0 %}
+  <div class="opinie-kopf">
+    <h2>{{ o.titel }}</h2>
+    {% if liste.size > 1 %}<div class="pfeile" hidden>
+      <button type="button" data-richtung="-1" aria-label="{{ o.zurueck }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" data-richtung="1" aria-label="{{ o.weiter }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>{% endif %}
+  </div>
+  <ul class="karten" tabindex="0" aria-label="{{ o.titel }}">
+    {% for r in liste %}<li class="karte">
+      <p class="sterne" role="img" aria-label="{{ r.gwiazdki }} {{ o.sterne }}">{% for i in (1..5) %}<svg viewBox="0 0 24 24" aria-hidden="true"{% if i <= r.gwiazdki %} class="voll"{% endif %} style="--i:{{ i }}"><path pathLength="1" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z"/></svg>{% endfor %}</p>
+      <blockquote{% if r.jezyk %} lang="{{ r.jezyk }}"{% endif %}>{{ r.tekst | escape }}</blockquote>
+      <p class="von"><b>{{ r.imie | escape }}</b><br>Google{% if r.data %}, {% assign d = r.data | split: "-" %}{% if d[1] %}{{ d[1] }}/{% endif %}{{ d[0] }}{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="opinie-fuss"><a class="knopf" href="{{ p.google_napisz | escape }}" target="_blank" rel="noopener">{{ o.schreiben }}</a> <a href="{{ p.google_opinie | escape }}" target="_blank" rel="noopener">{{ o.alle }}</a></p>
+  <p class="hinweis">{{ o.hinweis }}</p>
+{% else %}
+  <div class="einladung">
+    <p class="sterne" aria-hidden="true">{% for i in (1..5) %}<svg viewBox="0 0 24 24" style="--i:{{ i }}"><path pathLength="1" d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z"/></svg>{% endfor %}</p>
+    <h2>{{ o.leer_titel }}</h2>
+    <p>{{ o.leer_text }}</p>
+    <a class="knopf" href="{{ p.google_napisz | escape }}" target="_blank" rel="noopener">{{ o.schreiben }}</a>
+  </div>
+{% endif %}
 </div></section>

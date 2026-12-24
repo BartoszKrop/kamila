@@ -1,0 +1,14 @@
+# Opinie z Google. Wklejaj tylko prawdziwe opinie, słowo w słowo, z profilu:
+# https://maps.google.com/maps?cid=990702628914401277
+#
+# Dopóki lista jest pusta, strona pokazuje zaproszenie do napisania opinii.
+# Po dodaniu pierwszej sama przełącza się na karty z opiniami.
+#
+# Wzór (usuń znaki # na początku i wpisz prawdziwą opinię):
+#
+# - imie: Imię i inicjał jak w Google
+#   gwiazdki: 5
+#   data: 2026-12
+#   jezyk: de
+#   tekst: "Treść opinii w cudzysłowie."
+[]

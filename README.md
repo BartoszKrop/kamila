@@ -14,6 +14,7 @@ Otwórz plik na GitHubie, kliknij ołówek, zmień tekst i zapisz (Commit change
 | Co | Gdzie |
 | --- | --- |
 | Ceny, czas wizyt, godziny, e-mail, telefon, linki do Doctolib | `_data/praxis.yml` (raz dla wszystkich języków) |
+| Opinie z Google | `_data/opinie.yml` (wzór w środku; tylko prawdziwe, słowo w słowo) |
 | Teksty | `_data/de.yml`, `_data/en.yml`, `_data/pl.yml` |
 | Zdjęcia | `assets/img/` (podmień plik, zostaw nazwę) |
 | Kolory | początek `assets/css/style.css` |
@@ -26,7 +27,7 @@ Dni i godziny dla Google są osobno, w `_layouts/default.html` (`openingHoursSpe
 
 - [ ] Kamila akceptuje treść, zdjęcia i publikację
 - [ ] Nowa polityka prywatności (Datenschutz). Obecna opisuje Squarespace, a link w `_data/praxis.yml` prowadzi do starej strony i po jej wyłączeniu przestanie działać
-- [ ] Sprawdzony numer telefonu w Impressum (wygląda, jakby brakowało cyfry)
+- [ ] Potwierdzony numer telefonu w Impressum (poprawiony na numer z profilu Google)
 - [ ] Oryginalne zdjęcia zamiast obecnych kopii w `assets/img/`
 - [ ] `oficjalna: true` w `_config.yml`, dopiero wtedy Google zacznie indeksować stronę
 - [ ] Własna domena w Settings → Pages. Stare adresy podstron już mają przekierowania

@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-<script src="{{ '/assets/js/menue.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/js/menue.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer onerror="document.documentElement.classList.remove('js')"></script>
 {% if s == "start" %}<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalBusiness","name":"Osteopathie Kamila Pilat","url":{{ page.url | absolute_url | jsonify }},"image":{{ '/assets/img/vorschau.jpg' | absolute_url | jsonify }},"email":{{ p.email | jsonify }},"address":{"@type":"PostalAddress","streetAddress":"Tegeler Str. 27","postalCode":"13353","addressLocality":"Berlin","addressCountry":"DE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday"],"opens":"08:00","closes":"14:00"}]}
 </script>{% endif %}

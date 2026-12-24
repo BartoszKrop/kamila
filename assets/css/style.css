@@ -171,3 +171,58 @@ b,strong{font-weight:500}
   details[open]::details-content{height:auto}
 }
 @media(prefers-reduced-motion:reduce){.marker,.strich path,details::details-content{transition:none!important}}
+
+/* Opinie z Google */
+.kontakt{padding-bottom:clamp(3rem,6vw,5rem)}
+.opinie{background:var(--weiss);padding-block:calc(var(--schraege) + 3rem) calc(var(--schraege) + 4.5rem);clip-path:polygon(0 var(--schraege),100% 0,100% 100%,0 100%)}
+.opinie-kopf{display:flex;align-items:center;gap:1rem 1.8rem;margin-bottom:1.8rem}
+.sterne{display:flex;gap:.3rem;margin:0}
+.sterne svg{width:1.5rem;height:1.5rem;overflow:visible}
+.sterne path{fill:transparent;stroke:var(--gruen);stroke-width:1.4;stroke-linejoin:round;stroke-dasharray:1;transition:stroke-dashoffset .7s ease-out calc(var(--i)*.13s),fill .4s ease-out calc(var(--i)*.13s + .5s)}
+.sterne .voll path{fill:var(--gruen)}
+.js .sterne:not(.sichtbar) path{stroke-dashoffset:1;fill:transparent}
+.einladung{display:grid;justify-items:start;gap:1.1rem;max-width:38rem}
+.einladung p{margin:0}
+.einladung .sterne{gap:.55rem}.einladung .sterne svg{width:2.4rem;height:2.4rem}
+.karten{list-style:none;margin:0 calc(var(--rand)*-1);padding:.2rem var(--rand) 1rem;display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--rand);scrollbar-width:none}
+.karten::-webkit-scrollbar{display:none}
+.karte{flex:0 0 min(84%,22rem);scroll-snap-align:start;display:flex;flex-direction:column;gap:1rem;background:var(--creme);border-radius:26px;padding:1.6rem}
+.karte .sterne svg{width:1.25rem;height:1.25rem}
+.karte blockquote{margin:0;flex:1}
+.karte .von{margin:0;font-size:.9rem;line-height:1.5}
+.pfeile{display:flex;gap:.6rem}
+.pfeile button{width:48px;height:48px;border:1.5px solid var(--gruen);border-radius:50%;background:none;color:var(--gruen);cursor:pointer;padding:11px;transition:background-color .2s,color .2s,opacity .2s}
+.pfeile button:hover:not(:disabled){background:var(--gruen);color:#fff}
+.pfeile button:disabled{opacity:.35;cursor:default}
+.pfeile svg{display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.opinie-fuss{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin:1rem 0 0}
+
+/* Bewegung im Ganzen */
+@view-transition{navigation:auto}
+.kopf{view-transition-name:kopf}.doctolib{view-transition-name:doctolib}
+.zeichnen{display:block}
+.welle{display:block;width:min(11rem,50%);margin-top:1rem;overflow:visible}
+.welle path{fill:none;stroke:var(--gruen);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:1;transition:stroke-dashoffset 1.5s cubic-bezier(.4,0,.2,1) .2s}
+.js .zeichnen:not(.sichtbar) path{stroke-dashoffset:1;opacity:0}
+.js .auf{opacity:0;transform:translateY(26px)}
+.js .auf.sichtbar{opacity:1;transform:none;transition:opacity .8s ease-out var(--nach,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--nach,0s)}
+.js .bild img{transform:scale(1.08);transition:transform 1.5s cubic-bezier(.2,.7,.2,1)}
+.js .bild.sichtbar img{transform:none}
+.js .kontakt h3{border-color:transparent;background:linear-gradient(var(--braun),var(--braun)) 0 100%/100% 1px no-repeat;transition:background-size .9s ease-out var(--nach,.2s)}
+.js .kontakt .auf:not(.sichtbar) h3{background-size:0 1px}
+.hero>img{animation:naeher 9s cubic-bezier(.2,.6,.3,1) both}
+@keyframes naeher{from{transform:scale(1.07)}}
+.knopf{transition:background-color .2s,transform .2s}
+.knopf:active{transform:scale(.97)}
+@media(hover:hover){.js .therapie:hover .bild.sichtbar img{transform:scale(1.035);transition-duration:.7s}}
+@media(max-width:1199px){
+  .menue.offen{animation:menue .25s ease-out}
+  @keyframes menue{from{opacity:0;transform:translateY(-10px)}}
+}
+@media(max-width:760px){.fuss .innen{gap:.6rem 1.8rem}}
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  .js .auf,.js .bild img{opacity:1;transform:none}
+  *{animation:none!important;transition:none!important}
+}
+@media print{.js .auf{opacity:1;transform:none}.doctolib{display:none}}
