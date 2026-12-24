@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}{%- assign p = site.data.praxis -%}{%- assign k = page.seite -%}{%- assign x = t[k] -%}{%- assign pr = p.preise[k] -%}
+<section class="banner">
+  <img src="{% if k == 'osteo' %}{{ '/assets/img/massage.webp' | relative_url }}{% else %}{{ '/assets/img/tablett.webp' | relative_url }}{% endif %}" alt="" style="object-position:50% 60%" fetchpriority="high">
+  <div class="innen"><h1>{{ x.titel }}</h1><p{% if t.start.motto_lang %} lang="{{ t.start.motto_lang }}"{% endif %}>{{ t.start.motto | join: " " }}</p></div>
+</section>
+<section class="seite"><div class="innen zwei">
+  <div class="text">
+    <h2>{{ x.kopf }}</h2>
+    {% for a in x.text %}<p>{{ a }}</p>
+    {% endfor %}{% if x.kopf2 %}<h3>{{ x.kopf2 }}</h3>
+    {% for a in x.text2 %}<p>{{ a }}</p>
+    {% endfor %}{% endif %}
+    <div class="fragen">
+      <details open id="ablauf"><summary>{{ x.ablauf_titel }}</summary><div>
+        {% for a in x.ablauf %}<p>{{ a }}</p>
+        {% endfor %}<ul><li>{{ t.wort.erst }}: {{ pr.erst_min }} {{ t.wort.minuten }}</li><li>{{ t.wort.folge }}: {{ pr.folge_min }} {{ t.wort.minuten }}</li></ul></div></details>
+      <details><summary>{{ t.wort.kosten }}</summary><div>
+        <ul><li>{{ t.wort.erst }} ({{ pr.erst_min }} {{ t.wort.minuten }}): {{ pr.erst }}</li><li>{{ t.wort.folge }} ({{ pr.folge_min }} {{ t.wort.minuten }}): {{ pr.folge }}</li></ul>
+        <p>{{ t.wort.zahlung }}</p>
+        <p><b>{{ t.wort.absage }}</b><br>{{ t.wort.absage_text | replace: "HONORAR", p.ausfallhonorar }}</p></div></details>
+      <details><summary>{{ t.wort.erstattung }}</summary><div>
+        {% for a in x.erstattung %}<p>{{ a }}</p>
+        {% endfor %}{% if k == "osteo" %}<p><a href="{{ p.krankenkassen }}">{{ t.wort.mehr_kassen }}</a></p>{% endif %}</div></details>
+      <details><summary>{{ x.mitbringen_titel }}</summary><div>
+        <p>{{ x.mitbringen }}</p>
+        {% if x.mitbringen_liste %}<ul>{% for a in x.mitbringen_liste %}<li>{{ a }}</li>{% endfor %}</ul>{% endif %}</div></details>
+    </div>
+    <a class="knopf" href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a>
+    <p class="hinweis">{{ t.wort.online }}</p>
+  </div>
+  <div class="bilder">
+    {% if k == "osteo" %}{% include bild.html name="nacken" %}{% include bild.html name="schultern" %}{% include bild.html name="bauch" %}
+    {% else %}{% include bild.html name="illustration" %}{% include bild.html name="ohr" ki=true %}{% include bild.html name="nadeln" ki=true %}{% endif %}
+  </div>
+</div></section>

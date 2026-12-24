@@ -1,0 +1,82 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}{%- assign p = site.data.praxis -%}
+<section class="hero">
+  <img src="{{ '/assets/img/hero.webp' | relative_url }}" alt="{{ t.alt.hero }}" fetchpriority="high">
+  <div class="innen">
+    <h1>{{ t.start.titel }}</h1>
+    <p class="name">Kamila Pilat</p>
+    <a class="knopf" href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a>
+  </div>
+  <p class="ki">{{ t.wort.ki }}</p>
+</section>
+
+<section class="willkommen"><div class="innen">
+  <h2{% if t.start.motto_lang %} lang="{{ t.start.motto_lang }}"{% endif %}>{{ t.start.motto | join: "<br>" }}</h2>
+  <div>
+    <p><b>{{ t.start.gruss }}</b></p>
+    {% for a in t.start.text %}<p>{{ a }}</p>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="therapien"><div class="innen">
+{% assign liste = "osteo,ohr" | split: "," %}{% for k in liste %}
+  <article class="therapie">
+    {% if k == "ohr" %}{% include bild.html name=k ki=true %}{% else %}{% include bild.html name=k %}{% endif %}
+    <h2>{{ t[k].titel }}</h2>
+    <ul>
+      {% for f in t[k].fragen %}<li><a href="{{ t.url[k] | relative_url }}{% unless forloop.first %}#ablauf{% endunless %}">{{ f }}</a></li>
+      {% endfor %}{% for f in t[k].fragen_kosten %}<li><a href="{{ t.url.preise | relative_url }}{% unless forloop.first %}#erstattung{% endunless %}">{{ f }}</a></li>
+      {% endfor %}
+    </ul>
+    <a class="knopf" href="{{ t.url[k] | relative_url }}">{{ t[k].mehr }}</a>
+  </article>
+{% endfor %}
+</div></section>
+
+<section class="ueber" id="ueber-mich"><div class="innen">
+  <div class="zwei">
+    <div>
+      <h2>{{ t.wort.ueber }}</h2>
+      {% for a in t.ueber.text %}<p>{% if forloop.first %}<b>{{ t.ueber.fett }}</b> {% endif %}{{ a }}</p>
+      {% endfor %}
+    </div>
+    {% include bild.html name="portrait" %}
+  </div>
+  <div class="zwei werdegang">
+    <div>
+      <h3>{{ t.ueber.ausbildung_titel }}</h3>
+      {% for a in t.ueber.ausbildung %}<p><b>{{ a.titel }}</b><br>{{ a.text }}</p>
+      {% endfor %}
+    </div>
+    <div>
+      <h3>{{ t.ueber.weiter_titel }}</h3>
+      <dl>{% for a in t.ueber.weiter %}<dt>{{ a.jahr }}</dt><dd>{{ a.text }}</dd>
+      {% endfor %}</dl>
+    </div>
+  </div>
+</div></section>
+
+<section class="zitat"><figure class="innen">
+  <blockquote>{{ t.start.zitat }}</blockquote>
+  <figcaption>Albert Einstein</figcaption>
+</figure></section>
+<div class="galerie" tabindex="0" role="group" aria-label="{{ t.alt.galerie }}">
+  {% assign bilder = "kopf,mann,nacken,ruecken,bauch" | split: "," %}{% for b in bilder %}<img src="{{ '/assets/img/' | append: b | append: '.webp' | relative_url }}" alt="{{ t.alt[b] }}" loading="lazy">
+  {% endfor %}
+</div>
+
+<section class="kontakt" id="kontakt"><div class="innen drei">
+  <div><h3>{{ t.wort.kontakt }}</h3>
+    <p><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+    <p><a href="{{ p.health_space }}">Health Space Berlin</a> {{ t.kontakt.standort }}</p>
+    <p><a href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a></p></div>
+  <div><h3>{{ t.kontakt.zeiten }}</h3>
+    {% for z in t.kontakt.tage %}<p><b>{{ z.tag }}</b> {% if z.uhr %}{{ p.uhrzeit }} {{ t.kontakt.uhr }}{% else %}{{ z.text }}{% endif %}</p>
+    {% endfor %}</div>
+  <div><h3>{{ t.kontakt.anfahrt }}</h3>
+    <p><b>Health Space Berlin</b><br>{{ p.adresse | join: "<br>" }}</p>
+    <p><b>{{ t.kontakt.oepnv }}</b><br>{{ p.oepnv | join: "<br>" }}</p></div>
+</div></section>

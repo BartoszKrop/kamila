@@ -1,0 +1,122 @@
+# Teksty polskie. Zmieniaj tylko tekst po dwukropku lub myślniku, wcięcia zostaw bez zmian.
+url: {start: /pl/, osteo: /pl/osteopatia/, ohr: /pl/aurikuloterapia/, preise: /pl/cennik/}
+beschreibung: Gabinet osteopatyczny i aurikuloterapia w Berlinie (Wedding). Kamila Pilat, Heilpraktikerin. Wizyty po polsku, rezerwacja online przez Doctolib.
+wort:
+  inhalt: Przejdź do treści
+  menue: Menu
+  home: Home
+  ueber: O mnie
+  kontakt: Kontakt
+  termin: Umów się na wizytę
+  termin_kurz: Wizyta
+  nachricht: Wiadomość
+  ki: Wygenerowane przez AI
+  erst: Pierwsza wizyta
+  folge: Kolejna wizyta
+  minuten: minut
+  kosten: Jakie są koszty terapii?
+  erstattung: Refundacja kosztów
+  absage: Odwołanie wizyty
+  mehr_kassen: Więcej informacji o kasach chorych (po niemiecku)
+  online: Wizytę możesz łatwo i wygodnie umówić online przez Doctolib.
+  zahlung: Płatność odbywa się bezpośrednio w gabinecie w formie bezgotówkowej (Visa, Mastercard, American Express, Girocard oraz Apple Pay i Google Pay).
+  absage_text: Jeśli nie możesz skorzystać z umówionej wizyty, proszę o jej odwołanie z co najmniej 24-godzinnym wyprzedzeniem. W przypadku późniejszego odwołania wizyty lub nieobecności zastrzegam sobie prawo do naliczenia opłaty w wysokości HONORAR.
+start:
+  titel: Gabinet Osteopatyczny i Aurikuloterapia
+  motto: [Your body., Your balance.]
+  motto_lang: en
+  gruss: Zapraszam serdecznie!
+  text:
+    - Każdy człowiek jest wyjątkowy i ma swoją własną historię. Dlatego w mojej pracy osteopatycznej w centrum uwagi znajduje się człowiek jako całość – z jego indywidualnymi potrzebami, dolegliwościami i sytuacją życiową.
+    - Zależy mi na stworzeniu miejsca, w którym jest czas i przestrzeń na uważną terapię dostosowaną do indywidualnych potrzeb. Ze spokojem, wrażliwością i holistycznym spojrzeniem pragnę lepiej rozumieć wzajemne zależności zachodzące w ciele, aby towarzyszyć każdemu na jego osobistej drodze.
+    - Zdrowie postrzegam jako wartość, którą możemy aktywnie kształtować. Osteopatia może dostarczać impulsów do zmian, pogłębiać poznanie własnego ciała i otwierać nowe możliwości bardziej świadomego dbania o siebie. Dobre samopoczucie we własnym ciele kształtuje się bowiem nie tylko podczas terapii, lecz także poprzez to, co robimy dla siebie każdego dnia.
+    - Z radością pragnę towarzyszyć i wspierać każdego na jego własnej drodze do lepszego samopoczucia.
+  zitat: „Człowiek jest częścią całości, którą nazywamy Wszechświatem.”
+osteo:
+  titel: Osteopatia
+  mehr: Więcej o osteopatii
+  fragen: [Czym jest osteopatia?, Jak przebiega wizyta osteopatyczna?]
+  fragen_kosten: [Jakie są koszty terapii osteopatycznej?, Czy kasa chorych może zwrócić część kosztów leczenia?]
+  kopf: Czym jest osteopatia?
+  text:
+    - Osteopatia to holistyczna metoda terapii manualnej, która postrzega człowieka jako integralną całość. Uwzględnia liczne wzajemne zależności pomiędzy poszczególnymi strukturami i funkcjami organizmu. Jednym z podstawowych założeń osteopatii jest spojrzenie na dolegliwości nie tylko przez pryzmat miejsca ich występowania, lecz także w szerszym kontekście powiązań zachodzących w całym ciele.
+    - Osteopatia ma już blisko 150-letnią historię. Jej twórca, amerykański lekarz Andrew Taylor Still (1828–1917), opierał swoją koncepcję na przekonaniu, że organizm posiada naturalne mechanizmy służące utrzymaniu i przywracaniu zdrowia. Wspieranie tych naturalnych procesów oraz równowagi organizmu do dziś stanowi jeden z fundamentów osteopatii.
+  ablauf_titel: Jak przebiega wizyta osteopatyczna?
+  ablauf:
+    - Na początku wizyty poświęcamy czas na spokojną rozmowę o dolegliwościach oraz dotychczasowym stanie zdrowia. Następnie przeprowadzam badanie manualne, które pozwala lepiej zrozumieć możliwe zależności zachodzące w organizmie. Uzyskane w ten sposób informacje stanowią podstawę dalszej terapii, dostosowanej do indywidualnych potrzeb pacjenta.
+  erstattung:
+    - W zależności od rodzaju ubezpieczenia oraz indywidualnych warunków istnieje możliwość częściowego zwrotu kosztów terapii przez państwowe lub prywatne kasy chorych w Niemczech. Zachęcam do wcześniejszego kontaktu ze swoją kasą chorych w celu ustalenia, czy i w jakim zakresie koszty terapii mogą zostać zrefundowane.
+  mitbringen_titel: Co warto zabrać ze sobą na wizytę?
+  mitbringen: "Aby zapewnić Ci komfort i swobodę ruchów podczas terapii, proszę, zabierz ze sobą:"
+  mitbringen_liste:
+    - Wygodny, krótki strój sportowy lub bieliznę
+    - Duży ręcznik
+    - Istotną dokumentację medyczną, wyniki badań laboratoryjnych lub obrazowych (np. rezonansu magnetycznego lub RTG), jeśli je posiadasz
+ohr:
+  titel: Aurikuloterapia
+  mehr: Więcej o aurikuloterapii
+  fragen: [Na czym polega aurikuloterapia?, Jak przebiega wizyta?]
+  fragen_kosten: [Jakie są koszty aurikuloterapii?]
+  kopf: Poznaj aurikuloterapię
+  text:
+    - W aurikuloterapii określone punkty na małżowinie usznej stymuluje się za pomocą cienkich igieł. Metoda ta opiera się na założeniu, że poszczególne obszary ciała znajdują swoje odzwierciedlenie na uchu, a poprzez stymulację odpowiednich punktów można na nie oddziaływać.
+    - Korzenie tej metody sięgają odległych czasów. Pierwsze formy terapii wykorzystujących obszar ucha można odnaleźć zarówno w tradycyjnej medycynie chińskiej, jak i w europejskiej tradycji leczniczej. Do rozwoju współczesnej aurikuloterapii w szczególności przyczynił się francuski lekarz Paul Nogier (1908–1996).
+    - W latach 50. ubiegłego wieku opracował model przedstawiający ludzkie ciało na małżowinie usznej w postaci odwróconego embrionu. Jego obserwacje stały się podstawą do systematycznego przyporządkowania poszczególnych obszarów ciała określonym punktom na uchu.
+  kopf2: Jak działa aurikuloterapia?
+  text2:
+    - Ucho jest ściśle połączone z mózgiem za pośrednictwem licznych nerwów. Należą do nich między innymi nerw trójdzielny i nerw błędny, które odgrywają ważną rolę w przekazywaniu bodźców oraz regulacji różnych funkcji organizmu.
+    - Podczas stymulacji określonych punktów na uchu za pomocą cienkich igieł bodźce docierają drogami nerwowymi do mózgu, gdzie mogą wpływać na różne procesy zachodzące w organizmie. Szczególnie interesujące są naturalne mechanizmy regulacji bólu. Nasz organizm posiada własne mechanizmy, które pomagają łagodzić ból. To, czy i w jaki sposób aurikuloterapia może wspierać te procesy, jest przedmiotem badań naukowych.
+    - Interesujące jest również powiązanie z autonomicznym układem nerwowym, który odpowiada między innymi za regulację pracy serca, trawienia oraz równowagi pomiędzy napięciem a odprężeniem. Aurikuloterapia nawiązuje do tych fascynujących zależności pomiędzy uchem, mózgiem i całym ciałem.
+  ablauf_titel: Jak przebiega terapia?
+  ablauf:
+    - Każdą wizytę rozpoczynamy od spokojnej rozmowy o Twoich dolegliwościach i dotychczasowym stanie zdrowia. Na tej podstawie dobieram punkty akupunkturowe, uwzględniając Twoje indywidualne potrzeby.
+    - Po dezynfekcji skóry w wybranych punktach na uchu umieszczam cienkie, sterylne igły jednorazowego użytku. Igły pozostają w uchu przez około 20 minut. W tym czasie możesz wygodnie usiąść lub się położyć i w spokoju się zrelaksować. Następnie delikatnie usuwam igły.
+    - W zależności od rodzaju dolegliwości mogę również zastosować niewielkie igły do długotrwałej stymulacji, które pozostają w uchu przez kilka dni.
+  erstattung:
+    - Koszty aurikuloterapii z reguły nie są refundowane przez państwowe kasy chorych. W przypadku prywatnego ubezpieczenia zdrowotnego lub odpowiedniego ubezpieczenia dodatkowego możliwy jest częściowy lub całkowity zwrot kosztów, w zależności od warunków polisy.
+    - Zachęcam Cię do wcześniejszego kontaktu ze swoim ubezpieczycielem, aby dowiedzieć się, na jakich zasadach i w jakim zakresie możliwa jest refundacja kosztów terapii.
+  mitbringen_titel: Co warto zabrać ze sobą na wizytę?
+  mitbringen: Aurikuloterapia nie wymaga specjalnego przygotowania. Jeśli masz aktualną dokumentację medyczną, która może mieć znaczenie dla terapii, możesz zabrać ją ze sobą na wizytę. Warto również przygotować listę regularnie przyjmowanych leków.
+preise:
+  titel: Cennik
+  kopf: Koszty i refundacja
+  osteo: Częściowa refundacja kosztów terapii jest możliwa zarówno w ramach państwowego, jak i prywatnego ubezpieczenia zdrowotnego. Wysokość refundacji zależy od warunków ubezpieczenia oraz indywidualnych kryteriów.
+  ohr: Państwowe kasy chorych z reguły nie pokrywają kosztów aurikuloterapii. Prywatne lub dodatkowe ubezpieczenia zdrowotne mogą, w zależności od warunków polisy, umożliwiać częściowy lub całkowity zwrot kosztów terapii.
+  hinweis: Zachęcam Cię do wcześniejszego kontaktu ze swoim ubezpieczycielem, aby dowiedzieć się, czy i w jakim zakresie koszty terapii mogą zostać zrefundowane.
+ueber:
+  fett: Nasze ciało jest częścią większej całości.
+  text:
+    - To, czego doświadczamy, jak się czujemy i z czym mierzymy się na co dzień, może na wiele sposobów wpływać na nasze zdrowie. Dlatego w swojej pracy przywiązuję dużą uwagę również do emocjonalnych aspektów życia, które pozwalają lepiej zrozumieć wzajemne zależności zachodzące w organizmie. Niekiedy potrzeba na to czasu, a przede wszystkim poczucia, że jesteśmy naprawdę wysłuchani, a nasze potrzeby i troski traktowane są z uwagą i szacunkiem.
+    - Od 2024 roku posiadam niemieckie uprawnienia Heilpraktikerin. Swoją wiedzę pogłębiam podczas studiów osteopatycznych w trybie dziennym w Osteopathie Schule Deutschland (OSD) w Berlinie, a także uczestnicząc w licznych szkoleniach specjalistycznych. Szczególnie interesują mnie wzajemne zależności pomiędzy sferą fizyczną i emocjonalną, w celu lepszego rozumienia własnego ciała. Posługuję się językiem niemieckim, angielskim oraz polskim, dzięki czemu z przyjemnością towarzyszę pacjentom w każdym z tych języków.
+    - Im bardziej zgłębiam tajniki ludzkiego ciała, tym bardziej fascynuje mnie złożoność naszej natury. Jestem przekonana, że człowiek jest czymś znacznie więcej niż tylko tym, co można zaobserwować i wyjaśnić na poziomie fizycznym.
+    - Poznawanie różnych wymiarów ludzkiej natury, odkrywanie nowych perspektyw oraz nieustanne pogłębianie ich zrozumienia stanowią dla mnie ważną część zarówno drogi zawodowej, jak i osobistej.
+  ausbildung_titel: Wykształcenie
+  ausbildung:
+    - {titel: Heilpraktikerin, text: "2024: uzyskanie niemieckich uprawnień do wykonywania zawodu Heilpraktiker (naturopatia)"}
+    - {titel: Osteopatia, text: "Obecnie studia osteopatyczne w Osteopathie Schule Deutschland (OSD) w Berlinie, planowane ukończenie: 2027"}
+  weiter_titel: Szkolenia
+  weiter:
+    - {jahr: 2026, text: Osteopatyczne techniki nasłuchu (Listening)}
+    - {jahr: 2025, text: Kinezjologia}
+    - {jahr: 2024, text: Aurikuloterapia (akupunktura ucha)}
+    - {jahr: 2023, text: Terapia pijawkami}
+    - {jahr: 2023, text: Refleksoterapia stóp}
+kontakt:
+  zeiten: Godziny otwarcia
+  tage: [{tag: Pon., uhr: true}, {tag: Śr., uhr: true}, {tag: Sob., text: do indywidualnego uzgodnienia}]
+  anfahrt: Dojazd
+  oepnv: Komunikacją miejską
+alt:
+  hero: Stół do terapii z kocami, w tle rośliny przy oknie
+  osteo: Kamila Pilat podczas terapii karku i barku pacjentki
+  ohr: Ucho z cienkimi igłami do akupunktury
+  portrait: Portret Kamili Pilat
+  kopf: Terapia klatki piersiowej i karku
+  mann: Terapia okolicy żuchwy
+  nacken: Dłonie podtrzymujące kark pacjentki
+  ruecken: Dłonie na plecach pacjenta
+  bauch: Terapia brzucha
+  schultern: Kamila Pilat podczas terapii okolicy barków
+  illustration: "Własna ilustracja: ucho z zaznaczonymi punktami akupunktury"
+  nadeln: Igły do akupunktury na mosiężnej tacce
+  galerie: Zdjęcia z terapii

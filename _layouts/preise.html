@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}{%- assign p = site.data.praxis -%}
+<section class="banner"><img src="{{ '/assets/img/notizbuch.webp' | relative_url }}" alt="" style="object-position:50% 60%" fetchpriority="high"><div class="innen"><h1>{{ t.preise.kopf | escape }}</h1></div><p class="ki">{{ t.wort.ki }}</p></section>
+<section class="seite"><div class="innen">
+  <div class="preise">
+    {% assign liste = "osteo,ohr" | split: "," %}{% for k in liste %}{% assign pr = p.preise[k] %}
+    <div><h2>{{ t[k].titel }}</h2><table>
+      <tr><th scope="row">{{ t.wort.erst }}<small>{{ pr.erst_min }} {{ t.wort.minuten }}</small></th><td>{{ pr.erst }}</td></tr>
+      <tr><th scope="row">{{ t.wort.folge }}<small>{{ pr.folge_min }} {{ t.wort.minuten }}</small></th><td>{{ pr.folge }}</td></tr></table></div>
+    {% endfor %}
+  </div>
+  <div class="schmal">
+    <h2 id="erstattung">{{ t.wort.erstattung }}</h2>
+    <p><b>{{ t.osteo.titel }}</b><br>{{ t.preise.osteo }} <a href="{{ p.krankenkassen }}">{{ t.wort.mehr_kassen }}</a></p>
+    <p><b>{{ t.ohr.titel }}</b><br>{{ t.preise.ohr }}</p>
+    <p>{{ t.preise.hinweis }}</p>
+    <h2>{{ t.wort.absage }}</h2>
+    <p>{{ t.wort.absage_text | replace: "HONORAR", p.ausfallhonorar }}</p>
+  </div>
+</div></section>

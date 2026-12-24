@@ -1,0 +1,60 @@
+{%- assign t = site.data[page.lang] -%}{%- assign p = site.data.praxis -%}{%- assign s = page.seite -%}
+{%- if s == "start" -%}{%- assign titel = t.start.titel -%}{%- elsif t.url[s] -%}{%- assign titel = t[s].titel -%}{%- else -%}{%- assign titel = page.titel -%}{%- endif -%}
+{%- assign sprachen = "de,en,pl" | split: "," -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titel }} | Osteopathie Kamila Pilat, Berlin</title>
+{% if s == "osteo" or s == "ohr" %}{% assign besch = t[s].text[0] | truncate: 155 %}{% else %}{% assign besch = t.beschreibung %}{% endif -%}
+<meta name="description" content="{{ besch | escape }}">
+{% unless site.oficjalna %}<meta name="robots" content="noindex">{% endunless %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if t.url[s] %}{% for l in sprachen %}<link rel="alternate" hreflang="{{ l }}" href="{{ site.data[l].url[s] | absolute_url }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.data.de.url[s] | absolute_url }}">{% endif %}
+<meta property="og:title" content="{{ titel }} | Osteopathie Kamila Pilat">
+<meta property="og:description" content="{{ besch | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/vorschau.jpg' | absolute_url }}">
+<meta name="theme-color" content="#f6f3ea">
+<link rel="icon" href="{{ '/assets/img/icon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<script src="{{ '/assets/js/menue.js' | relative_url }}" defer></script>
+{% if s == "start" %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Osteopathie Kamila Pilat","url":{{ page.url | absolute_url | jsonify }},"image":{{ '/assets/img/vorschau.jpg' | absolute_url | jsonify }},"email":{{ p.email | jsonify }},"address":{"@type":"PostalAddress","streetAddress":"Tegeler Str. 27","postalCode":"13353","addressLocality":"Berlin","addressCountry":"DE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday"],"opens":"08:00","closes":"14:00"}]}
+</script>{% endif %}
+</head>
+<body>
+<a class="sprung" href="#inhalt">{{ t.wort.inhalt }}</a>
+<header class="kopf"><div class="innen">
+  <a class="logo" href="{{ t.url.start | relative_url }}"><img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="Osteopathie Kamila Pilat" width="675" height="219"></a>
+  <button class="burger" aria-label="{{ t.wort.menue }}" aria-expanded="false" aria-controls="menue"><span></span><span></span></button>
+  <nav class="menue" id="menue">
+    <a href="{{ t.url.start | relative_url }}"{% if s == "start" %} aria-current="page"{% endif %}>{{ t.wort.home }}</a>
+    <a href="{{ t.url.osteo | relative_url }}"{% if s == "osteo" %} aria-current="page"{% endif %}>{{ t.osteo.titel }}</a>
+    <a href="{{ t.url.ohr | relative_url }}"{% if s == "ohr" %} aria-current="page"{% endif %}>{{ t.ohr.menue | default: t.ohr.titel }}</a>
+    <a href="{{ t.url.preise | relative_url }}"{% if s == "preise" %} aria-current="page"{% endif %}>{{ t.preise.titel }}</a>
+    <a href="{{ t.url.start | relative_url }}#ueber-mich">{{ t.wort.ueber }}</a>
+    <a href="{{ t.url.start | relative_url }}#kontakt">{{ t.wort.kontakt }}</a>
+    <span class="sprachen">{% for l in sprachen %}{% if l == page.lang and t.url[s] %}<b>{{ l | upcase }}</b>{% else %}<a href="{{ site.data[l].url[s] | default: site.data[l].url.start | relative_url }}" lang="{{ l }}" hreflang="{{ l }}">{{ l | upcase }}</a>{% endif %}{% endfor %}</span>
+    <a class="knopf" href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a>
+  </nav>
+</div></header>
+<main id="inhalt">
+{{ content }}
+</main>
+<footer class="fuss"><div class="innen">
+  <span class="marke">Osteopathie Kamila Pilat</span>
+  <a href="mailto:{{ p.email }}">{{ p.email }}</a>
+  <a href="{{ '/impressum/' | relative_url }}" hreflang="de">Impressum</a>
+  <a href="{{ p.datenschutz }}" hreflang="de">Datenschutz</a>
+</div></footer>
+<aside class="doctolib" aria-label="Doctolib">Doctolib
+  <a href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin_kurz }}</a>
+  <a href="{{ p.doctolib_nachricht }}">{{ t.wort.nachricht }}</a>
+</aside>
+</body>
+</html>

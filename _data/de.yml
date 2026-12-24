@@ -1,0 +1,121 @@
+# Teksty niemieckie. Zmieniaj tylko tekst po dwukropku lub myślniku, wcięcia zostaw bez zmian.
+url: {start: /, osteo: /osteopathie/, ohr: /ohrakupunktur/, preise: /preise/}
+beschreibung: Praxis für Osteopathie und Ohrakupunktur in Berlin-Wedding. Kamila Pilat, Heilpraktikerin. Termine online über Doctolib.
+wort:
+  inhalt: Zum Inhalt springen
+  menue: Menü
+  home: Home
+  ueber: Über mich
+  kontakt: Kontakt
+  termin: Termin buchen
+  termin_kurz: Termin
+  nachricht: Nachricht
+  ki: KI-generiert
+  erst: Erstbehandlung
+  folge: Folgebehandlung
+  minuten: Minuten
+  kosten: Kosten
+  erstattung: Kostenerstattung
+  absage: Terminabsage
+  mehr_kassen: Weitere Infos zu den Krankenkassen
+  online: Termine können einfach und bequem online über Doctolib gebucht werden.
+  zahlung: Die Bezahlung erfolgt direkt vor Ort per Kartenzahlung (Visa, Mastercard, American Express, Girocard sowie Apple Pay und Google Pay).
+  absage_text: Solltest du einen Termin nicht wahrnehmen können, sage diesen bitte mindestens 24 Stunden vorher ab. Bei kurzfristigeren Absagen oder Nichterscheinen behalte ich mir vor, ein Ausfallhonorar von HONORAR zu berechnen.
+start:
+  titel: Praxis für Osteopathie und Ohrakupunktur
+  motto: [Dein Körper., Dein Gleichgewicht.]
+  gruss: Herzlich willkommen!
+  text:
+    - Jeder Mensch ist einzigartig und bringt seine eigene Geschichte mit. Deshalb steht in meiner osteopathischen Arbeit der Mensch als Ganzes im Mittelpunkt – mit seinen individuellen Bedürfnissen, Beschwerden und Lebensumständen.
+    - Mir ist es wichtig, einen Ort zu schaffen, an dem Zeit und Raum für eine aufmerksame, persönliche Behandlung entstehen. Mit Ruhe, Feingefühl und einem ganzheitlichen Blick möchte ich die Zusammenhänge im Körper besser verstehen, um Menschen auf ihrem individuellen Weg zu begleiten.
+    - Dabei sehe ich Gesundheit als etwas, das wir aktiv mitgestalten können. Osteopathie kann Impulse geben, die eigene Körperwahrnehmung stärken und neue Möglichkeiten eröffnen, bewusster mit sich selbst umzugehen. Denn ein gutes Körpergefühl entsteht nicht nur während einer Behandlung, sondern auch durch das, was wir im Alltag für uns tun.
+    - Ich freue mich darauf, Menschen auf ihrem eigenen Weg zu mehr Wohlbefinden zu begleiten und unterstützen zu dürfen.
+  zitat: „Ein Mensch ist ein Teil des Ganzen, das wir Universum nennen.“
+osteo:
+  titel: Osteopathie
+  mehr: Mehr zur Osteopathie
+  fragen: [Was ist Osteopathie?, Wie läuft eine Behandlung ab?]
+  fragen_kosten: [Wie gestalten sich die Kosten?, Kann meine Krankenkasse anteilig Kosten erstatten?]
+  kopf: Was ist Osteopathie?
+  text:
+    - Die Osteopathie ist eine ganzheitliche, manuelle Behandlungsmethode, die den Menschen als Einheit betrachtet. Dabei werden die vielfältigen Verbindungen zwischen den verschiedenen Strukturen und Funktionen des Körpers berücksichtigt. Ein wesentlicher Ansatz der Osteopathie ist es, Beschwerden nicht nur dort zu betrachten, wo sie sich zeigen, sondern auch mögliche Zusammenhänge im Körper zu erkennen.
+    - Ihre Ursprünge reichen rund 150 Jahre zurück. Der amerikanische Arzt Andrew Taylor Still (1828–1917) begründete die Osteopathie mit der Überzeugung, dass der Körper eigene Prozesse besitzt, die auf die Erhaltung und Wiederherstellung von Gesundheit ausgerichtet sind. Die Unterstützung dieser natürlichen Prozesse und des körperlichen Gleichgewichts gehört bis heute zu den grundlegenden Gedanken der Osteopathie.
+  ablauf_titel: Wie läuft eine Behandlung ab?
+  ablauf:
+    - Zu Beginn nehmen wir uns Zeit für ein Gespräch über deine Beschwerden und deine gesundheitliche Vorgeschichte. Anschließend folgt eine körperliche Untersuchung, um mögliche Zusammenhänge besser zu verstehen. Die Erkenntnisse daraus bilden die Grundlage für die anschließende Behandlung, bei der deine persönlichen Bedürfnisse im Mittelpunkt stehen.
+  erstattung:
+    - Eine anteilige Erstattung der Behandlungskosten durch gesetzliche oder private Krankenkassen ist je nach Versicherung und individuellen Voraussetzungen möglich. Bitte informiere dich vorab bei deiner Krankenkasse, ob und in welchem Umfang die Kosten übernommen werden.
+  mitbringen_titel: Was bringe ich zum Termin mit?
+  mitbringen: "Damit du dich während der Behandlung wohlfühlst und frei bewegen kannst, bring bitte Folgendes mit:"
+  mitbringen_liste:
+    - Bequeme kurze Sportkleidung oder Unterwäsche
+    - Ein großes Handtuch
+    - "Falls vorhanden: relevante Arztbriefe, Laborbefunde oder Ergebnisse bildgebender Untersuchungen (z. B. MRT oder Röntgen)"
+ohr:
+  titel: Ohrakupunktur
+  mehr: Mehr zur Ohrakupunktur
+  fragen: [Wie funktioniert die Methode?, Wie läuft ein Termin ab?]
+  fragen_kosten: [Wie gestalten sich die Kosten?]
+  kopf: Einblick in die Ohrakupunktur
+  text:
+    - Bei der Ohrakupunktur werden bestimmte Punkte an der Ohrmuschel mit feinen Nadeln stimuliert. Dahinter steht die Vorstellung, dass sich verschiedene Bereiche des Körpers am Ohr widerspiegeln und über diese Punkte angesprochen werden können.
+    - Die Wurzeln dieser Behandlungsform reichen weit zurück. Sowohl in der traditionellen chinesischen Medizin als auch in der europäischen Heilkunde finden sich frühe Formen der Behandlung am Ohr. Die moderne Ohrakupunktur wurde vor allem durch den französischen Arzt Paul Nogier (1908–1996) geprägt.
+    - In den 1950er-Jahren entwickelte er ein Modell, das den menschlichen Körper wie einen auf dem Kopf stehenden Embryo auf der Ohrmuschel darstellt. Seine Beobachtungen bildeten die Grundlage für eine systematische Zuordnung verschiedener Körperbereiche zu bestimmten Punkten an der Ohrmuschel, die bis heute in der Ohrakupunktur Anwendung findet.
+  kopf2: Wie wirkt Ohrakupunktur?
+  text2:
+    - Das Ohr ist über zahlreiche Nerven eng mit dem Gehirn verbunden. Dazu gehören auch der Trigeminusnerv und der Vagusnerv, die eine wichtige Rolle bei der Weiterleitung von Reizen und der Steuerung verschiedener Körperfunktionen spielen.
+    - "Werden bestimmte Punkte am Ohr mit feinen Nadeln stimuliert, gelangen diese Reize über die Nervenbahnen zum Gehirn. Dort können sie unterschiedliche Prozesse ansprechen. Besonders interessant ist dabei die körpereigene Schmerzregulation: Unser Körper verfügt über eigene Mechanismen, um Schmerzen zu lindern. Ob und wie die Ohrakupunktur diese unterstützt, wird wissenschaftlich untersucht."
+    - Auch die Verbindung zum vegetativen Nervensystem ist von Interesse. Es reguliert unter anderem Herzschlag, Verdauung und das Zusammenspiel von Anspannung und Entspannung. Die Ohrakupunktur setzt hier an einem spannenden Zusammenspiel zwischen Ohr, Gehirn und Körper an.
+  ablauf_titel: Wie läuft eine Behandlung ab?
+  ablauf:
+    - Zu Beginn nehmen wir uns Zeit für ein persönliches Gespräch über deine Beschwerden und deine gesundheitliche Vorgeschichte. Auf dieser Grundlage werden individuell abgestimmte Akupunkturpunkte ausgewählt.
+    - Nach der Desinfektion werden feine, sterile Einmalnadeln an den entsprechenden Punkten gesetzt. Während die Nadeln etwa 20 Minuten im Ohr verbleiben, kannst du in Ruhe sitzen oder liegen und dich entspannen. Anschließend werden die Nadeln vorsichtig entfernt. Je nach Beschwerden können auch kleine Dauernadeln eingesetzt werden, die mehrere Tage im Ohr verbleiben.
+  erstattung:
+    - Die Kosten für eine Ohrakupunktur werden von den gesetzlichen Krankenkassen in der Regel nicht übernommen. Bei privaten Krankenversicherungen oder entsprechenden Zusatzversicherungen ist eine anteilige oder vollständige Erstattung je nach Tarif möglich. Bitte informiere dich vorab bei deiner Versicherung über die jeweiligen Voraussetzungen.
+  mitbringen_titel: Was bringe ich zum Termin mit?
+  mitbringen: Für die Ohrakupunktur ist keine besondere Vorbereitung notwendig. Falls vorhanden, können relevante ärztliche Befunde und eine Übersicht der regelmäßig eingenommenen Medikamente mitgebracht werden.
+preise:
+  titel: Preise
+  kopf: Kosten & Kostenerstattung
+  osteo: Eine anteilige Erstattung der Behandlungskosten ist sowohl durch gesetzliche als auch private Krankenkassen möglich. Die Höhe der Erstattung hängt von der jeweiligen Versicherung und den individuellen Voraussetzungen ab.
+  ohr: Die gesetzlichen Krankenkassen übernehmen die Kosten in der Regel nicht. Private Kranken- oder Zusatzversicherungen können je nach Tarif eine anteilige oder vollständige Erstattung ermöglichen.
+  hinweis: Bitte kläre vorab mit deiner Krankenkasse, ob und in welcher Höhe die Kosten übernommen werden.
+ueber:
+  fett: Unser Körper steht nicht für sich allein.
+  text:
+    - Was wir erleben, wie wir uns fühlen und was uns im Alltag beschäftigt, kann sich auf unterschiedliche Weise auf unsere Gesundheit auswirken. Deshalb ist es mir wichtig, auch die emotionalen und persönlichen Hintergründe zu berücksichtigen, um Zusammenhänge besser zu verstehen. Dabei braucht es manchmal Zeit und vor allem das Gefühl, mit seinen Anliegen wirklich gehört und ernst genommen zu werden.
+    - Seit 2024 bin ich Heilpraktikerin und vertiefe mein Wissen im osteopathischen Vollzeitstudium an der OSD in Berlin sowie durch zahlreiche Fortbildungen. Besonders interessiert mich dabei das Zusammenspiel verschiedener körperlicher und emotionaler Einflüsse und die Frage, wie wir unseren eigenen Körper besser verstehen können. Ich spreche Deutsch, Englisch und Polnisch und freue mich, Menschen auch in diesen Sprachen begleiten zu können.
+    - Je mehr ich mich mit dem menschlichen Körper beschäftige, desto faszinierender finde ich, wie vielschichtig wir in unserem Wesen sind. Was mich dabei besonders anspricht, ist die Erkenntnis, dass wir weit mehr sind als das, was sich auf rein körperlicher Ebene erklären oder beobachten lässt.
+    - Ein wichtiger Teil meines Weges ist es, die verschiedenen Facetten des Menschseins besser kennenzulernen, neue Perspektiven zu entdecken und mein Verständnis dafür stetig zu erweitern.
+  ausbildung_titel: Ausbildung
+  ausbildung:
+    - {titel: Heilpraktikerin, text: 2024 Heilpraktikererlaubnis}
+    - {titel: Osteopathie, text: "aktuell Osteopathisches Vollzeitstudium an der OSD Berlin, voraussichtlicher Abschluss 2027"}
+  weiter_titel: Weiterbildungen
+  weiter:
+    - {jahr: 2026, text: Osteopathische Listening-Techniken}
+    - {jahr: 2025, text: Kinesiologie}
+    - {jahr: 2024, text: Ohrakupunktur}
+    - {jahr: 2023, text: Blutegeltherapie}
+    - {jahr: 2023, text: Fußreflexzonentherapie}
+kontakt:
+  standort: (Praxisstandort)
+  zeiten: Öffnungszeiten
+  tage: [{tag: Mo, uhr: true}, {tag: Mi, uhr: true}, {tag: Sa, text: nach Vereinbarung}]
+  uhr: Uhr
+  anfahrt: Anfahrt
+  oepnv: Mit dem ÖPNV
+alt:
+  hero: Behandlungsliege mit Decken, dahinter Pflanzen am Fenster
+  osteo: Kamila Pilat behandelt Nacken und Schulter einer Patientin
+  ohr: Ohr mit feinen Akupunkturnadeln
+  portrait: Porträt von Kamila Pilat
+  kopf: Behandlung an Brustkorb und Nacken
+  mann: Behandlung am Kiefer
+  nacken: Hände stützen den Nacken einer Patientin
+  ruecken: Hände auf dem Rücken eines Patienten
+  bauch: Behandlung am Bauch
+  schultern: Kamila Pilat behandelt den Schulterbereich
+  illustration: "Eigene Illustration: Ohr mit eingezeichneten Akupunkturpunkten"
+  nadeln: Akupunkturnadeln auf einer Messingschale
+  galerie: Bilder aus der Behandlung

@@ -1,0 +1,125 @@
+# Teksty angielskie. Zmieniaj tylko tekst po dwukropku lub myślniku, wcięcia zostaw bez zmian.
+url: {start: /en/, osteo: /en/osteopathy/, ohr: /en/auricular-acupuncture/, preise: /en/prices/}
+beschreibung: Osteopathy and ear acupuncture practice in Berlin-Wedding. Kamila Pilat, Heilpraktikerin. Book online through Doctolib.
+wort:
+  inhalt: Skip to content
+  menue: Menu
+  home: Home
+  ueber: About me
+  kontakt: Contact
+  termin: Book an appointment
+  termin_kurz: Book
+  nachricht: Message
+  ki: AI-generated
+  erst: First appointment
+  folge: Follow-up appointment
+  minuten: minutes
+  kosten: Prices
+  erstattung: Insurance coverage
+  absage: Cancellation policy
+  mehr_kassen: More about health insurance providers (in German)
+  online: You can conveniently schedule your appointment online through Doctolib.
+  zahlung: You can conveniently pay by card at the practice after your appointment (Visa, Mastercard, American Express, Girocard, Apple Pay and Google Pay).
+  absage_text: If you are unable to attend your appointment, please cancel at least 24 hours in advance. For cancellations made with less than 24 hours' notice or missed appointments, I reserve the right to charge a cancellation fee of HONORAR.
+start:
+  titel: Osteopathy and Ear Acupuncture Practice
+  motto: [Your body., Your balance.]
+  gruss: Welcome to my practice
+  text:
+    - Every person is unique and brings their own story with them. That is why my osteopathic practice focuses on the whole person—with their individual needs, symptoms, and life circumstances.
+    - It is important to me to create a space where there is time and room for attentive, personalized care. With calm, sensitivity, and a holistic perspective, I aim to better understand the connections within the body so I can support people on their individual journeys.
+    - In this process, I view health as something we can actively influence. Osteopathy can provide inspiration, strengthen one’s body awareness, and open up new possibilities for relating to oneself more mindfully. After all, a sense of well-being does not arise solely during a treatment session, but also through what we do for ourselves in our daily lives.
+    - I look forward to accompanying and supporting individuals on their own journey toward greater well-being.
+  zitat: “A human being is a part of the whole that we call the universe.”
+osteo:
+  titel: Osteopathy
+  mehr: More about osteopathy
+  fragen: ["What is osteopathy?", "What can I expect during a treatment?"]
+  fragen_kosten: ["How much does a treatment cost?", "Will my health insurance cover any of the costs?"]
+  kopf: Discover osteopathy
+  text:
+    - Osteopathy is a holistic, hands-on approach to treatment that views the body as an interconnected whole. It takes into account the complex relationships between the body's various structures and functions. A fundamental principle of osteopathy is to look beyond the area where symptoms occur and explore potential connections throughout the body.
+    - The origins of osteopathy date back approximately 150 years. It was founded by the American physician Andrew Taylor Still (1828–1917), who believed in the body's natural ability to maintain and restore health. Supporting these natural processes and promoting balance within the body remain central principles of osteopathy today.
+  ablauf_titel: What can I expect during a treatment?
+  ablauf:
+    - At the beginning of your appointment, we take time to discuss your current concerns and medical history. This is followed by a physical examination to gain a better understanding of possible connections within the body. The findings form the basis for your treatment, which is tailored to your individual needs.
+  erstattung:
+    - Depending on your insurance provider and individual policy, you may be eligible for partial reimbursement of osteopathic treatment costs through statutory or private health insurance.
+    - We recommend checking with your health insurance provider in advance to find out whether and to what extent your treatment costs are covered.
+  mitbringen_titel: What should I bring to my appointment?
+  mitbringen: "To help you feel comfortable and move freely during your treatment, please bring the following:"
+  mitbringen_liste:
+    - Comfortable, short sportswear or underwear
+    - A large towel
+    - Any relevant medical reports, laboratory results or imaging reports (e.g. MRI scans or X-rays), if available
+ohr:
+  titel: Auricular Acupuncture
+  menue: Ear acupuncture
+  mehr: More about auricular acupuncture
+  fragen: ["How does the method work?", "What can I expect during a session?"]
+  fragen_kosten: ["How much does a session cost?"]
+  kopf: Discover auricular acupuncture
+  text:
+    - Auricular acupuncture involves the gentle stimulation of specific points on the outer ear using fine needles. This approach is based on the idea that different areas of the body are reflected in the ear and can be influenced through these points.
+    - The roots of this treatment method go back centuries, with early forms of ear-based therapies found in both Traditional Chinese Medicine and European healing practices. Modern auricular acupuncture was largely shaped by the French physician Paul Nogier (1908–1996).
+    - In the 1950s, he developed a model representing the human body as an inverted embryo on the outer ear. His observations laid the foundation for a systematic mapping of different areas of the body to specific points on the ear, a concept that continues to be used in auricular acupuncture today.
+  kopf2: How does auricular acupuncture work?
+  text2:
+    - The ear is closely connected to the brain through an extensive network of nerves, including the trigeminal nerve and the vagus nerve. These nerves play an important role in transmitting sensory signals and regulating various functions throughout the body.
+    - When specific points on the ear are stimulated with fine needles, signals travel along nerve pathways to the brain, where they may influence different physiological processes.
+    - One area of particular interest is the body's natural pain regulation system. Our bodies have their own mechanisms for managing and relieving pain, and researchers are exploring whether and how auricular acupuncture may support these processes.
+    - Another interesting aspect is its potential connection to the autonomic nervous system, which helps regulate essential functions such as heart rate, digestion, and the balance between activity and relaxation.
+    - Auricular acupuncture draws on this fascinating relationship between the ear, the brain, and the body.
+  ablauf_titel: What can I expect during a treatment?
+  ablauf:
+    - At the beginning of your appointment, we take time to discuss your current concerns and medical history. Based on this conversation, acupuncture points are carefully selected to suit your individual needs.
+    - After gently disinfecting the ear, fine, sterile single-use needles are inserted into the selected points. The needles remain in place for approximately 20 minutes, during which you can sit or lie down comfortably and relax.
+    - The needles are then carefully removed. Depending on your symptoms, small semi-permanent needles may also be used, which can remain in the ear for several days.
+  erstattung:
+    - The costs of auricular acupuncture are generally not covered by public health insurance in Germany. However, depending on your individual policy, private health insurance or supplementary insurance may cover part or all of the treatment costs.
+    - We recommend checking with your insurance provider in advance to find out whether your treatment is covered and under which conditions.
+  mitbringen_titel: What should I bring to my appointment?
+  mitbringen: No special preparation is needed for auricular acupuncture. If available, you are welcome to bring any relevant medical reports and a list of medications you take regularly.
+preise:
+  titel: Prices
+  kopf: Prices & Reimbursement
+  osteo: Partial reimbursement of osteopathic treatment costs may be available through both public and private health insurance in Germany. The amount reimbursed depends on your insurance provider and individual policy.
+  ohr: The costs of auricular acupuncture are generally not covered by public health insurance in Germany. However, depending on your individual policy, private health insurance or supplementary insurance may cover part or all of the treatment costs.
+  hinweis: We recommend checking with your health insurance provider in advance to find out whether and to what extent your treatment costs are covered.
+ueber:
+  fett: Our bodies do not stand alone.
+  text:
+    - What we experience, how we feel, and what occupies our minds in everyday life can affect our health in many different ways. That is why I believe it is important to consider emotional and personal factors as well, in order to gain a deeper understanding of how everything is connected. Taking the time to listen and making someone feel truly heard and understood is an important part of this process.
+    - I have been a licensed Heilpraktikerin (German alternative healthcare practitioner) since 2024 and continue to deepen my knowledge through full-time studies in osteopathy at the OSD in Berlin, as well as through various additional training courses. I am particularly interested in the connection between physical and emotional influences and in exploring how we can develop a better understanding of our own bodies. I speak German, English, and Polish and am happy to support people on their journey in all three languages.
+    - The more I learn about the human body, the more fascinated I become by how complex and multifaceted we are as human beings. What I find particularly meaningful is the understanding that there is so much more to a person than what can be explained or observed on a purely physical level.
+    - Exploring these different aspects of human beings, discovering new perspectives, and continuously deepening my understanding of them is an important part of my journey.
+  ausbildung_titel: Education
+  ausbildung:
+    - {titel: Heilpraktikerin (German alternative healthcare practitioner), text: Licensed since 2024}
+    - {titel: Osteopathy, text: "Currently pursuing full-time studies in osteopathy at OSD Berlin, expected graduation 2027"}
+  weiter_titel: Additional training
+  weiter:
+    - {jahr: 2026, text: Osteopathic listening techniques}
+    - {jahr: 2025, text: Kinesiology}
+    - {jahr: 2024, text: Auricular acupuncture}
+    - {jahr: 2023, text: Leech therapy}
+    - {jahr: 2023, text: Foot reflexology}
+kontakt:
+  zeiten: Opening hours
+  tage: [{tag: Mon, uhr: true}, {tag: Wed, uhr: true}, {tag: Sat, text: available upon request}]
+  anfahrt: Directions
+  oepnv: By public transport
+alt:
+  hero: Treatment table with blankets, plants by the window behind it
+  osteo: Kamila Pilat treating a patient's neck and shoulder
+  ohr: Ear with fine acupuncture needles
+  portrait: Portrait of Kamila Pilat
+  kopf: Treatment of the chest and neck
+  mann: Treatment of the jaw
+  nacken: Hands supporting a patient's neck
+  ruecken: Hands on a patient's back
+  bauch: Treatment of the abdomen
+  schultern: Kamila Pilat treating the shoulder area
+  illustration: "Original illustration: ear with acupuncture points marked"
+  nadeln: Acupuncture needles on a brass dish
+  galerie: Photos of treatments

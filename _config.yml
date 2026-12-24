@@ -1,0 +1,10 @@
+title: Osteopathie Kamila Pilat
+
+# false = Google nie indeksuje strony (wersja robocza).
+# Zmień na true dopiero, gdy ta strona zastąpi obecną osteo-pilat.de.
+oficjalna: false
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

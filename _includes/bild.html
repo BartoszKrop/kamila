@@ -1,0 +1,2 @@
+{%- assign bt = site.data[page.lang] -%}
+<figure class="bild"><img src="{{ '/assets/img/' | append: include.name | append: '.webp' | relative_url }}" alt="{{ bt.alt[include.name] }}"{% unless include.sofort %} loading="lazy"{% endunless %}>{% if include.ki %}<figcaption class="ki">{{ bt.wort.ki }}</figcaption>{% endif %}</figure>
