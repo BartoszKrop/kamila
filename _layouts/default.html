@@ -40,7 +40,7 @@
     <a href="{{ t.url.start | relative_url }}#ueber-mich">{{ t.wort.ueber }}</a>
     <a href="{{ t.url.start | relative_url }}#kontakt">{{ t.wort.kontakt }}</a>
     <span class="sprachen">{% for l in sprachen %}{% if l == page.lang and t.url[s] %}<b>{{ l | upcase }}</b>{% else %}<a href="{{ site.data[l].url[s] | default: site.data[l].url.start | relative_url }}" lang="{{ l }}" hreflang="{{ l }}">{{ l | upcase }}</a>{% endif %}{% endfor %}</span>
-    <a class="knopf" href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a>
+    <a class="knopf" href="{{ p.doctolib_termin | escape }}" target="_blank" rel="noopener">{{ t.wort.termin }}</a>
   </nav>
 </div></header>
 <main id="inhalt">
@@ -53,8 +53,8 @@
   <a href="{{ p.datenschutz }}" hreflang="de">Datenschutz</a>
 </div></footer>
 <aside class="doctolib" aria-label="Doctolib">Doctolib
-  <a href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin_kurz }}</a>
-  <a href="{{ p.doctolib_nachricht }}">{{ t.wort.nachricht }}</a>
+  <a href="{{ p.doctolib_profil | escape }}" target="_blank" rel="noopener">{{ t.wort.termin_kurz }}</a>
+  <a href="{{ p.doctolib_nachricht | escape }}" target="_blank" rel="noopener">{{ t.wort.nachricht }}</a>
 </aside>
 </body>
 </html>

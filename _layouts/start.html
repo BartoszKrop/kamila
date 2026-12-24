@@ -7,9 +7,9 @@ layout: default
   <div class="innen">
     <h1>{{ t.start.titel }}</h1>
     <p class="name">Kamila Pilat</p>
-    <a class="knopf" href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a>
+    <a class="knopf" href="{{ p.doctolib_termin | escape }}" target="_blank" rel="noopener">{{ t.wort.termin }}</a>
   </div>
-  <p class="ki">{{ t.wort.ki }}</p>
+  {% if site.data.praxis.ki_hinweis %}<p class="ki">{{ t.wort.ki }}</p>{% endif %}
 </section>
 
 <section class="willkommen"><div class="innen">
@@ -72,7 +72,7 @@ layout: default
   <div><h3>{{ t.wort.kontakt }}</h3>
     <p><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>
     <p><a href="{{ p.health_space }}">Health Space Berlin</a> {{ t.kontakt.standort }}</p>
-    <p><a href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a></p></div>
+    <p><a href="{{ p.doctolib_termin | escape }}" target="_blank" rel="noopener">{{ t.wort.termin }}</a></p></div>
   <div><h3>{{ t.kontakt.zeiten }}</h3>
     {% for z in t.kontakt.tage %}<p><b>{{ z.tag }}</b> {% if z.uhr %}{{ p.uhrzeit }} {{ t.kontakt.uhr }}{% else %}{{ z.text }}{% endif %}</p>
     {% endfor %}</div>

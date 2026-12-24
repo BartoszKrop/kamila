@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- assign t = site.data[page.lang] -%}{%- assign p = site.data.praxis -%}
-<section class="banner"><img src="{{ '/assets/img/notizbuch.webp' | relative_url }}" alt="" style="object-position:50% 60%" fetchpriority="high"><div class="innen"><h1>{{ t.preise.kopf | escape }}</h1></div><p class="ki">{{ t.wort.ki }}</p></section>
+<section class="banner"><img src="{{ '/assets/img/notizbuch.webp' | relative_url }}" alt="" style="object-position:50% 60%" fetchpriority="high"><div class="innen"><h1>{{ t.preise.kopf | escape }}</h1></div>{% if site.data.praxis.ki_hinweis %}<p class="ki">{{ t.wort.ki }}</p>{% endif %}</section>
 <section class="seite"><div class="innen">
   <div class="preise">
     {% assign liste = "osteo,ohr" | split: "," %}{% for k in liste %}{% assign pr = p.preise[k] %}

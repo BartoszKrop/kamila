@@ -28,7 +28,7 @@ layout: default
         <p>{{ x.mitbringen }}</p>
         {% if x.mitbringen_liste %}<ul>{% for a in x.mitbringen_liste %}<li>{{ a }}</li>{% endfor %}</ul>{% endif %}</div></details>
     </div>
-    <a class="knopf" href="{{ p.doctolib_termin | escape }}">{{ t.wort.termin }}</a>
+    <a class="knopf" href="{{ p.doctolib_termin | escape }}" target="_blank" rel="noopener">{{ t.wort.termin }}</a>
     <p class="hinweis">{{ t.wort.online }}</p>
   </div>
   <div class="bilder">

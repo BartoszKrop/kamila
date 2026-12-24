@@ -2,13 +2,16 @@
 email: kontakt@osteo-pilat.de
 telefon: "+491526976141"
 doctolib_termin: "https://www.doctolib.de/osteopath/berlin/kamila-pilat/booking/motives?specialityId=1232&telehealth=false&placeId=practice-895960&source=profile"
-doctolib_nachricht: "https://www.doctolib.de/osteopath/berlin/kamila-pilat/patient-request"
+doctolib_profil: "https://www.doctolib.de/osteopath/berlin/kamila-pilat?utm_campaign=website-button&utm_source=online-booking&utm_medium=referral"
+doctolib_nachricht: "https://www.doctolib.de/osteopath/berlin/kamila-pilat/patient-request?utm_campaign=website-button&utm_source=patient-messaging&utm_medium=referral"
 krankenkassen: "https://www.osteokompass.de/patienteninfo-krankenkassen"
 health_space: "https://health-space.berlin/"
 datenschutz: "https://www.osteo-pilat.de/datenschutz"
 adresse: [Tegeler Str. 27 (Souterrain links), 13353 Berlin]
 oepnv: ["U6/U9: U Leopoldplatz", "U9: U Amrumer Str.", "S41/S42: S+U Wedding"]
 uhrzeit: 8:00 – 14:00
+# true = napis „KI-generiert” na zdjęciach z AI
+ki_hinweis: false
 ausfallhonorar: 60 €
 preise:
   osteo: {erst: 100 – 110 €, erst_min: 90, folge: 85 – 95 €, folge_min: 60}
