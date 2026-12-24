@@ -5,7 +5,7 @@ layout: default
 <section class="hero">
   <img src="{{ '/assets/img/hero.webp' | relative_url }}" alt="{{ t.alt.hero }}" fetchpriority="high">
   <div class="innen">
-    <h1>{{ t.start.titel }}</h1>
+    <h1><span class="marker">{{ t.start.titel }}</span></h1>
     <p class="name">Kamila Pilat</p>
     <a class="knopf" href="{{ p.doctolib_termin | escape }}" target="_blank" rel="noopener">{{ t.wort.termin }}</a>
   </div>
@@ -60,11 +60,11 @@ layout: default
 </div></section>
 
 <section class="zitat"><figure class="innen">
-  <blockquote>{{ t.start.zitat }}</blockquote>
-  <figcaption>Albert Einstein</figcaption>
+  <blockquote><span class="marker">{{ t.start.zitat }}</span></blockquote>
+  <figcaption><span class="strich">Albert Einstein<svg viewBox="0 0 180 8" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 6.5C45 3.5 120 2 179 4"/></svg></span></figcaption>
 </figure></section>
 <div class="galerie" tabindex="0" role="group" aria-label="{{ t.alt.galerie }}">
-  {% assign bilder = "kopf,mann,nacken,ruecken,bauch" | split: "," %}{% for b in bilder %}<img src="{{ '/assets/img/' | append: b | append: '.webp' | relative_url }}" alt="{{ t.alt[b] }}" loading="lazy">
+  {% assign bilder = "nacken,mann,bauch,kopf,ruecken" | split: "," %}{% for b in bilder %}<img src="{{ '/assets/img/' | append: b | append: '.webp' | relative_url }}" alt="{{ t.alt[b] }}" loading="lazy">
   {% endfor %}
 </div>
 
